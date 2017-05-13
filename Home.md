@@ -8,6 +8,6 @@ Welcome to the BoomBeastic wiki!
 
 ## Building your BoomBeastic
 
-* [BoomBeastic Mini]()
+* [BoomBeastic Mini](https://github.com/resin-io-projects/boombeastic/wiki/Mini)
 
 * [BoomBeastic Stereo]()
