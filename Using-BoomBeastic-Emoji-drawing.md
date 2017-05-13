@@ -6,7 +6,7 @@ You can reach it by pointing your browser to the BoomBeastic IP<sup>1</sup> unde
 
 **http://`boombeastic_ip`/emoji/** *where `boombeastic_ip` is your device IP<sup>1</sup>.*
 
-![LED Matrix Drawing](http://imgur.com/a/zyRR3)
+![LED Matrix Drawing](https://i.imgur.com/Ahnjk6Q.png)
 
 * Click on a grid dot to draw on it
 * Click on the green button to apply your design
