@@ -6,8 +6,10 @@ Welcome to the BoomBeastic wiki!
 
 2. [Configuration](https://github.com/resin-io-projects/boombeastic/wiki/Configuration)
 
-## Building your BoomBeastic
+## Building the BoomBeastic
 
 * [BoomBeastic Mini](https://github.com/resin-io-projects/boombeastic/wiki/Mini)
 
 * [BoomBeastic Stereo]()
+
+## Using the BoomBeastic
