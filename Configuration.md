@@ -1,0 +1,47 @@
+# Configuring your Boombeastic
+
+### Boombeastic Configuration Values
+For more about [environment variables](https://docs.resin.io/management/env-vars/)
+If you don’t set environment variables, you’ll get the defaults. WHich is fine.
+
+
+Environment Variable | Default | Description
+------------ | ------------- | -------------
+MOPIDY_MPD_PORT | `6680` | the port on which expose the [MPD service](https://www.musicpd.org/)
+MOPIDY_AUDIO_MIXER_VOLUME | `20` | the default volume
+PORTAL_SSID | `ResinAP` | the name of the Access Point that [wifi-connect](https://github.com/resin-io/resin-wifi-connect) spawns if no known WiFi networks are found in order to expose WiFi configuration
+
+**ProTip: this project uses [resin wifi connect](https://github.com/resin-io/resin-wifi-connect) if you change wifi network (like if you take this to a friend’s house to finish working on it). It’s a cool little feature that helps if the networks configured on the Pi aren’t available. After checking for known networks and not finding any, it acts as an access point (setting up a captive portal) which will allow you to connect to it by computer or phone and configure the new WiFi credentials.**
+
+### Music Streaming Services
+Now you should enable at least one music streaming service.  Most of these services require an account. Youtube is free and doesn't require authentication.
+
+If you have an account for a service you want to use with your Boombeastic, set the "ENABLED" variable to `true` and put your account information in the "Value" field on the "Environment Variable" section of the dashboard.  If you don't have an account for a particular service or don't want to use it, just skip that service's section.
+
+If you have questions about logging in, because you use a different service to access it, you’ll need to check Mopidy’s documentation for the service. For instance, if you want to know how to access your Spotify account with a Facebook login, you’ll go to the [Spotify extension readme](https://github.com/mopidy/mopidy-spotify)
+
+#### Google Music
+Environment Variable | Value | Description
+------------ | ------------- | -------------
+MOPIDY_GMUSIC_ENABLED | `0` | if set `1` loads the [Google Play Music extension](https://github.com/mopidy/mopidy-gmusic)
+MOPIDY_GMUSIC_USERNAME | `none` | your Google username
+MOPIDY_GMUSIC_PASSWORD | `none` | your Google Play Music password (an [app password](https://support.google.com/accounts/answer/185833) is suggested as a best practice)
+MOPIDY_GMUSIC_ALL_ACCESS | `0` | if set `1` configures the extension for handling the All Access subscription
+
+#### Spotify
+Environment Variable | Value | Description
+------------ | ------------- | -------------
+MOPIDY_SOUNDCLOUD_ENABLED | `0` | if set `1` loads the [SoundCloud extension](https://github.com/mopidy/mopidy-soundcloud)
+MOPIDY_SPOTIFY_USERNAME | `none` | your Spotify username
+MOPIDY_SPOTIFY_PASSWORD | `none` | your Spotify password
+
+#### Soundcloud
+Environment Variable | Value | Description
+------------ | ------------- | -------------
+MOPIDY_SOUNDCLOUD_ENABLED | `true`
+MOPIDY_SOUNDCLOUD_AUTH_TOKEN | `none` | your SoundCloud [token](https://www.mopidy.com/authenticate/)
+
+#### Youtube
+Environment Variable | Value | Description
+------------ | ------------- | -------------
+MOPIDY_YOUTUBE_ENABLED | `0` | if set `1` loads the [YouTube extension](https://github.com/mopidy/mopidy-youtube)
