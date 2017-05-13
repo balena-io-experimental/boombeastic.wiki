@@ -1,6 +1,6 @@
 Welcome to the BoomBeastic wiki!
 
-## <sup>1</sup> Setting up your Raspberry Pi for BoomBeastic
+## Setting up your Raspberry Pi for BoomBeastic <sup>1</sup> 
 
 1. [Provisioning](https://github.com/resin-io-projects/boombeastic/wiki/Provisioning)
 
@@ -14,6 +14,17 @@ Welcome to the BoomBeastic wiki!
 
 ## Using the BoomBeastic
 
+## Features
+
+### Web client
+
+### MPD client
+
+### AirPlay&reg; streaming <sup>2</sup> 
+
+
 #### Footnotes
 
 <sup>1</sup> *This documentation is assuming you're familiar with the terminal, and have git installed.*
+
+<sup>2</sup> *AirPlay is a registered trademark of Apple inc.*
