@@ -4,7 +4,7 @@ Welcome to the BoomBeastic wiki!
 
 1. [Provisioning](https://github.com/resin-io-projects/boombeastic/wiki/Provisioning)
 
-2. [Configuration]()
+2. [Configuration](https://github.com/resin-io-projects/boombeastic/wiki/Configuration)
 
 ## Building your BoomBeastic
 
