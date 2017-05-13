@@ -1,3 +1,5 @@
+By default, the LED Matrix Display is used to display the device state from the [resin-supervisor](https://docs.resin.io/understanding/understanding-devices/2.0.0/#resin-io-supervisor).
+
 BoomBeastic exposes a simple interface that allows you to draw on its LED Matrix display.
 
 You can reach it by pointing your browser to the BoomBeastic IP<sup>1</sup> under the `/emoji/` URI:
