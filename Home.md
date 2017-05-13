@@ -10,7 +10,7 @@ Welcome to the BoomBeastic wiki!
 
 * [BoomBeastic Mini](https://github.com/resin-io-projects/boombeastic/wiki/Mini)
 
-* [BoomBeastic Stereo]()
+* [BoomBeastic Stereo](https://github.com/resin-io-projects/boombeastic/wiki/Stereo)
 
 ## Using the BoomBeastic
 
