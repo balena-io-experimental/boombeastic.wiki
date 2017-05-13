@@ -1,5 +1,13 @@
-Welcome to the boombeastic wiki!
+Welcome to the BoomBeastic wiki!
 
-* [Boombeastic Mini]()
+## Setting up your Raspberry Pi for BoomBeastic
 
-* [Boombeastic Stereo]()
+1. [Provisioning]()
+
+2. [Configuration]()
+
+## Building your BoomBeastic
+
+* [BoomBeastic Mini]()
+
+* [BoomBeastic Stereo]()
