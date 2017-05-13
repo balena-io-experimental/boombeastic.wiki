@@ -81,16 +81,3 @@ Step 13. Wire the amp to the Pi
 Step 14. Now’s a good time to test the wiring, before closing it all up. Boot it up! Do you see a smiley face on the LED matrix? Does it connect to the network? Does it play music without ? If not, now’s a good time to find a wiring issue and fix it.
 
 Step 15. Bolt the layers of wood together. This may take some work to move the wires so the case can close. You can bend the pins (eg. to move the amp jumpers out of the way of the speaker).
-
-Step 16. Kick out the jams.
-Go to [resin dashboard] > application > device
-Turn on public URL.
-From the public URL dropdown, grab the link.
-Paste the link in a browser (or share it with your friends!) to start playing music.
-
-Alternative Step 16. Orrrrrr
-* To get the device IP, go to [resin dashboard] > application > device
-* Get device IP from the Status pane
-* Go to http://your_boombeastic_ip
-
-*Note: replace your_boombeastic_ip with the actual IP*
