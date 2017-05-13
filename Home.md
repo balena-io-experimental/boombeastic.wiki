@@ -14,11 +14,11 @@ Welcome to the BoomBeastic wiki!
 
 ## Using the BoomBeastic
 
-### Web client
+* [Web client](https://github.com/resin-io-projects/boombeastic/wiki/Usage_web)
 
-### MPD client
+* [MPD client](https://github.com/resin-io-projects/boombeastic/wiki/Usage_mpd)
 
-### AirPlay&reg; streaming <sup>3</sup> 
+* [AirPlay&reg; streaming](https://github.com/resin-io-projects/boombeastic/wiki/Usage_airplay) <sup>3</sup> 
 
 
 #### Footnotes
