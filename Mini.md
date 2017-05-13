@@ -2,7 +2,7 @@
 
 ## Parts list
 
-[here]() you can find the list
+[here](https://github.com/resin-io-projects/boombeastic/wiki/Mini_BoM) you can find the list
 
 ## Assembly
 
