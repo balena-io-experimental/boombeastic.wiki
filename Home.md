@@ -6,7 +6,7 @@ Welcome to the BoomBeastic wiki!
 
 2. [Configuration](https://github.com/resin-io-projects/boombeastic/wiki/Configuration)
 
-## Building the BoomBeastic
+## Building the BoomBeastic <sup>2</sup> 
 
 * [BoomBeastic Mini](https://github.com/resin-io-projects/boombeastic/wiki/Mini)
 
@@ -18,11 +18,13 @@ Welcome to the BoomBeastic wiki!
 
 ### MPD client
 
-### AirPlay&reg; streaming <sup>2</sup> 
+### AirPlay&reg; streaming <sup>3</sup> 
 
 
 #### Footnotes
 
 <sup>1</sup> *This documentation is assuming you're familiar with the terminal, and have git installed.*
 
-<sup>2</sup> *AirPlay is a registered trademark of Apple inc.*
+<sup>2</sup> *This documentation is assuming some basic soldering skills*
+
+<sup>3</sup> *AirPlay is a registered trademark of Apple inc.*
