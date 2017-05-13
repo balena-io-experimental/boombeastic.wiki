@@ -14,7 +14,7 @@ Welcome to the BoomBeastic wiki!
 
 ## Using the BoomBeastic
 
-* [Web client](https://github.com/resin-io-projects/boombeastic/wiki/Usage_web)
+* [Web client](https://github.com/resin-io-projects/boombeastic/wiki/Using-BoomBeastic-web-client)
 
 * [MPD client](https://github.com/resin-io-projects/boombeastic/wiki/Usage_mpd)
 
