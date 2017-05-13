@@ -14,8 +14,6 @@ Welcome to the BoomBeastic wiki!
 
 ## Using the BoomBeastic
 
-## Features
-
 ### Web client
 
 ### MPD client
