@@ -1,5 +1,7 @@
 # BoomBeastic Mini build guide
 
+![boombeastic mini veneew walnut](https://pbs.twimg.com/media/C_rNlnlUQAAF6lY.jpg:small)
+
 ## Parts list
 
 [here](https://github.com/resin-io-projects/boombeastic/wiki/Mini_BoM) you can find the list
