@@ -6,9 +6,9 @@
 
 ## Assembly
 
-Step 1. Start with the backplate, wooden layer 0 :)
+Step 1. Start with the backplate
 
-You’ll see the 0 etched into the top left of the wood layer. You’re going to add six nylon hex nuts screws (white plastic maybe link to pic) to the underside of the wood layer, and attach the nuts to the topside, screwing them down all the way.
+You’re going to add six nylon hex nuts screws (white plastic maybe link to pic) to the underside of the wood layer, and attach the nuts to the topside, screwing them down all the way.
 
 *Note: the only holes that won’t have screws bolts are the four most outer corners.*
 
@@ -43,7 +43,7 @@ Step 6. To the faceplate (with the resin logo) install four white nylon screws. 
 
 *Note: if the screw heads or nuts block being able to install the LED matrix, take the time to turn the nuts so they’re flush with the cutout, which should allow the LED matrix space.*
 
-Step 7. Sit the LED Backpack over the four white nylon hex nuts, with the pins you soldered on the bottom (relative to the faceplate).
+Step 7. Press-fit the LED Backpack in its housing (this is a tight fit by design), with the pins you soldered on the top (relative to the faceplate).
 
 Step 8. Align the speaker over the circular cutout in the faceplate, with the leads facing the closer edge of the back of the faceplate. Insert four nylon screws through the front of the faceplate and speaker frame. Use four black nylon nuts to tighten down.
 
