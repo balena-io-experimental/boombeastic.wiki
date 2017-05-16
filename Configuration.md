@@ -31,14 +31,14 @@ MOPIDY_GMUSIC_ALL_ACCESS | `0` | if set `1` configures the extension for handlin
 #### Spotify
 Environment Variable | Value | Description
 ------------ | ------------- | -------------
-MOPIDY_SOUNDCLOUD_ENABLED | `0` | if set `1` loads the [SoundCloud extension](https://github.com/mopidy/mopidy-soundcloud)
+MOPIDY_SPOTIFY_ENABLED | `0`
 MOPIDY_SPOTIFY_USERNAME | `none` | your Spotify username
 MOPIDY_SPOTIFY_PASSWORD | `none` | your Spotify password
 
 #### Soundcloud
 Environment Variable | Value | Description
 ------------ | ------------- | -------------
-MOPIDY_SOUNDCLOUD_ENABLED | `true`
+MOPIDY_SOUNDCLOUD_ENABLED | `true` | if set to `true` loads the [SoundCloud extension](https://github.com/mopidy/mopidy-soundcloud)
 MOPIDY_SOUNDCLOUD_AUTH_TOKEN | `none` | your SoundCloud [token](https://www.mopidy.com/authenticate/)
 
 #### Youtube
