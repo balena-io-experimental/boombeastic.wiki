@@ -10,7 +10,7 @@
 - set these variables in the `Fleet Configuration` application side tab
   - `RESIN_HOST_CONFIG_dtoverlay` = `hifiberry-dac`
   - `RESIN_HOST_CONFIG_device_tree_overlay` = `i2s-mmap`
-  - `RESIN_HOST_CONFIG_dtparam` = `audio=off`
+  - `RESIN_HOST_CONFIG_dtparam` = `audio=off,i2c_arm=on`
 
 - add the _resin remote_ to your local workspace using the useful shortcut in the dashboard UI.  Copy and paste the line from the top of your application page into a terminal and run it.
 - In your terminal run `git push resin master`.
