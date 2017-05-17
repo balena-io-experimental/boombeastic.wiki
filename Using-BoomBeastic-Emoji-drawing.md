@@ -13,4 +13,11 @@ You can reach it by pointing your browser to the BoomBeastic IP<sup>1</sup> unde
 * Click on the red button to clear the LED Matrix
 * Click on the yellow button to restore the resin-supervisor diagnostic
 
+## APIs
+Method | Parameters | Description
+------------ | ------------- | -------------
+`POST /v1/draw/<emoji>` | `<emoji>` needs to be a string of 64 bools comma separated | draws the given emoji
+`PUT /v1/draw` |  | resets the LED Matrix to show the Resin.io Supervisor state
+`DELETE /v1/draw` |  | clears the LED Matrix shutting down all pixels
+
 <sup>1</sup> *You can read about how to retrieve your BoomBeastic IP [here](https://github.com/resin-io-projects/boombeastic/wiki/Retrieving-device-IP)*
