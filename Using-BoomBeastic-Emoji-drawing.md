@@ -16,7 +16,7 @@ You can reach it by pointing your browser to the BoomBeastic IP<sup>1</sup> unde
 ## APIs
 Method | Parameters | Description
 ------------ | ------------- | -------------
-`POST /v1/draw/<emoji>` | `<emoji>` needs to be a string of 64 bools comma separated | draws the given emoji
+`POST /v1/draw/<emoji>` | `<emoji>` needs to be a string of 64 comma separated bools ( `0,0,1,0,1...` ) | draws the given emoji
 `PUT /v1/draw` |  | resets the LED Matrix to show the Resin.io Supervisor state
 `DELETE /v1/draw` |  | clears the LED Matrix shutting down all pixels
 
