@@ -22,6 +22,8 @@ Welcome to the BoomBeastic wiki!
 
 * [Emoji drawing](https://github.com/resin-io-projects/boombeastic/wiki/Using-BoomBeastic-Emoji-drawing)
 
+* [Setting up WiFi credentials](https://github.com/resin-io-projects/boombeastic/wiki/Setting-up-WiFi-credentials)
+
 #### Footnotes
 
 <sup>1</sup> *This documentation is assuming you're familiar with the terminal, and have git installed.*
