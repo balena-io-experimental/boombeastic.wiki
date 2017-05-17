@@ -1,0 +1,1 @@
+on boot, the BoomBeastic will attempt to connect to a known (previously configured) WiFi hotspot. If it won't find any, it will turn into an hotspot itself. The name of the hotspot will be `resinAP`
