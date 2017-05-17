@@ -28,4 +28,7 @@ Don't worry!  This is normal and just a security precaution before pushing code 
 
 - see the magic happening, your device is getting updated over-the-air (OTA)!
 
-After the OTA is completed, you can test the connection by pointing your browser to `your_boombeastic_ip:80` (get the device IP from the resin dashboard).
+After the OTA is completed, you can test the connection by pointing your browser to your BoomBeastic IP<sup>1</sup>
+
+
+<sup>1</sup> *You can read about how to retrieve your BoomBeastic IP [here](https://github.com/resin-io-projects/boombeastic/wiki/Retrieving-device-IP)*
