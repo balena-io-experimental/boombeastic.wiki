@@ -12,7 +12,7 @@ MOPIDY_AUDIO_MIXER_VOLUME | `20` | the default volume
 PORTAL_SSID | `ResinAP` | the name of the Access Point that [wifi-connect](https://github.com/resin-io/resin-wifi-connect) spawns if no known WiFi networks are found in order to expose WiFi configuration
 LED_MATRIX_BRIGHTNESS | `1` | the brightness of the LED Matrix. Accepts integers between `0` and `15`
 
-**ProTip: this project uses [resin wifi connect](https://github.com/resin-io/resin-wifi-connect) if you change wifi network (like if you take this to a friend’s house to finish working on it). It’s a cool little feature that helps if the networks configured on the Pi aren’t available. After checking for known networks and not finding any, it acts as an access point (setting up a captive portal) which will allow you to connect to it by computer or phone and configure the new WiFi credentials.**
+**ProTip: this project uses [resin wifi connect](https://github.com/resin-io/resin-wifi-connect) if you change wifi network (like if you take this to a friend’s house to finish working on it). It’s a cool little feature that helps if the networks configured on the Pi aren’t available. After checking for known networks and not finding any, it acts as an access point (setting up a captive portal) which will allow you to connect to it by computer or phone and configure the new WiFi credentials. Read more about how to use it [here](https://github.com/resin-io-projects/boombeastic/wiki/Setting-up-WiFi-credentials)**
 
 ### Music Streaming Services
 Now you should enable at least one music streaming service.  Most of these services require an account. Youtube is free and doesn't require authentication.
