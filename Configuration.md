@@ -39,7 +39,7 @@ MOPIDY_SPOTIFY_PASSWORD | `none` | your Spotify password
 #### Soundcloud
 Environment Variable | Value | Description
 ------------ | ------------- | -------------
-MOPIDY_SOUNDCLOUD_ENABLED | `true` | if set to `true` loads the [SoundCloud extension](https://github.com/mopidy/mopidy-soundcloud)
+MOPIDY_SOUNDCLOUD_ENABLED | `0` | if set to `1` loads the [SoundCloud extension](https://github.com/mopidy/mopidy-soundcloud)
 MOPIDY_SOUNDCLOUD_AUTH_TOKEN | `none` | your SoundCloud [token](https://www.mopidy.com/authenticate/)
 
 #### Youtube
