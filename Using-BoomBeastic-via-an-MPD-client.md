@@ -4,6 +4,8 @@ you need to set your BoomBeastic IP<sup>1</sup> and port.
 
 By default, BoomBeastic exposes the MPD daemon on port 6680
 
+You can use any MPD client, below there are some suggestions:
+
 ## Android
 
 * [M.A.L.P.](https://play.google.com/store/apps/details?id=org.gateshipone.malp)
