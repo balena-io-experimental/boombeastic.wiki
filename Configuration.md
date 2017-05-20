@@ -22,7 +22,7 @@ If you have an account for a service you want to use with your Boombeastic, set 
 If you have questions about logging in, because you use a different service to access it, you’ll need to check Mopidy’s documentation for the service. For instance, if you want to know how to access your Spotify account with a Facebook login, you’ll go to the [Spotify extension readme](https://github.com/mopidy/mopidy-spotify)
 
 #### Google Music
-Environment Variable | Value | Description
+Environment Variable | Default | Description
 ------------ | ------------- | -------------
 MOPIDY_GMUSIC_ENABLED | `0` | if set `1` loads the [Google Play Music extension](https://github.com/mopidy/mopidy-gmusic)
 MOPIDY_GMUSIC_USERNAME | `none` | your Google username
@@ -30,19 +30,19 @@ MOPIDY_GMUSIC_PASSWORD | `none` | your Google Play Music password (an [app passw
 MOPIDY_GMUSIC_ALL_ACCESS | `0` | if set `1` configures the extension for handling the All Access subscription
 
 #### Spotify
-Environment Variable | Value | Description
+Environment Variable | Default | Description
 ------------ | ------------- | -------------
 MOPIDY_SPOTIFY_ENABLED | `0`
 MOPIDY_SPOTIFY_USERNAME | `none` | your Spotify username
 MOPIDY_SPOTIFY_PASSWORD | `none` | your Spotify password
 
 #### Soundcloud
-Environment Variable | Value | Description
+Environment Variable | Default | Description
 ------------ | ------------- | -------------
 MOPIDY_SOUNDCLOUD_ENABLED | `0` | if set to `1` loads the [SoundCloud extension](https://github.com/mopidy/mopidy-soundcloud)
 MOPIDY_SOUNDCLOUD_AUTH_TOKEN | `none` | your SoundCloud [token](https://www.mopidy.com/authenticate/)
 
 #### Youtube
-Environment Variable | Value | Description
+Environment Variable | Default | Description
 ------------ | ------------- | -------------
 MOPIDY_YOUTUBE_ENABLED | `0` | if set `1` loads the [YouTube extension](https://github.com/mopidy/mopidy-youtube)
