@@ -57,7 +57,7 @@ Step 10. Thread the speaker wires through wooden layers 1-5.
 Step 11. Wire speaker to the 12S amp breakout on the backplate. Insert the dark wire into the – thingie on the terminal block, tighten the screw. Insert the red wire into the + thingie on the terminal block, tighten the screw.
 
 Step 12. Wire the LED matrix to the Pi
-From the jumper jerky peel four wires. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/blob/master/docs/v1/mini/rpi3/assembly.md) to wire the matrix, or this table:
+From the jumper jerky peel four wires. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/wiki/Wiring) to wire the matrix, or this table:
 
 | Wiring diagram color | LED Matrix pin | Raspberry Pi pin |
 |----------------------|----------------|------------------|
@@ -66,7 +66,8 @@ From the jumper jerky peel four wires. You can use the [wiring diagram](https://
 | orange               | SDA            | 3                |
 | violet               | SCL            | 5                |
 
-Step 13. Wire the amp to the Pi
+Step 13. Wire the amplifier to the Pi. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/wiki/Wiring) to wire the amplifier, or this table:
+
 
 | Wiring diagram color | Amp pin | Raspberry Pi pin |
 |----------------------|---------|------------------|
