@@ -16,7 +16,7 @@ Welcome to the BoomBeastic wiki!
 
 * [Web client](https://github.com/resin-io-projects/boombeastic/wiki/Using-BoomBeastic-web-client)
 
-* [MPD client](https://github.com/resin-io-projects/boombeastic/wiki/Usage_mpd)
+* [MPD client](https://github.com/resin-io-projects/boombeastic/wiki/Using-BoomBeastic-via-an-MPD-client)
 
 * [AirPlay&reg; streaming](https://github.com/resin-io-projects/boombeastic/wiki/Streaming-music-to-BoomBeastic-via-AirPlay) <sup>3</sup> 
 
