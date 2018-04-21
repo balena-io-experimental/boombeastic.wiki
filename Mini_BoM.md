@@ -1,6 +1,6 @@
 # BoomBeastic Mini Parts list
 
-[[https://bit.ly/2qQPQpJ]]
+[[https://www.dropbox.com/s/4k39biwp0axpetn/boombeastic%20parts.png|alt=parts]]
 
 Name | Manufacturer/Publisher | Link | Qty
 ------------ | ------------- | ------------ | -------------
