@@ -4,6 +4,8 @@
 
 [here](https://github.com/resin-io-projects/boombeastic/wiki/Mini_BoM) you can find the list
 
+![Parts](https://www.dropbox.com/s/4k39biwp0axpetn/boombeastic%20parts.png?raw=1)
+
 ## Assembly
 
 Step 1. Start with the backplate
