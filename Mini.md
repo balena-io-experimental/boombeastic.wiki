@@ -6,13 +6,12 @@
 
 **NB**: Make sure you use an official power supply with at least 2.5A. Poor power supply will directly affect the Boombeastic's functionality.
 
-[<img target="_blank" style="margin: 1em; auto;" src="https://www.dropbox.com/s/4k39biwp0axpetn/boombeastic%20parts.png?raw=1" /> ](https://www.dropbox.com/s/4k39biwp0axpetn/boombeastic%20parts.png?raw=1)
-
+[<img style="margin: 1em; auto;" src="https://www.dropbox.com/s/4k39biwp0axpetn/boombeastic%20parts.png?raw=1" target="_blank" /> ](https://www.dropbox.com/s/4k39biwp0axpetn/boombeastic%20parts.png?raw=1)
 
 ### Tools
 The only tools you'll need are i) a soldering iron; ii) a screwdriver and *optionally*, iii) a wire stripper. Scissors or a cutter might also come in handy (for step 2c)
 
-[<img style="margin: 1em auto; height: 350px;" height="350" src="https://www.dropbox.com/s/0yx8i1alagg20nr/Boombeastic%20tools.jpg?raw=1" />](https://www.dropbox.com/s/0yx8i1alagg20nr/Boombeastic%20tools.jpg?raw=1)
+[<img style="margin: 1em auto; height: 350px;" height="350" src="https://www.dropbox.com/s/0yx8i1alagg20nr/Boombeastic%20tools.jpg?raw=1" target="_blank" />](https://www.dropbox.com/s/0yx8i1alagg20nr/Boombeastic%20tools.jpg?raw=1)
 
 ## Assembly
 
@@ -22,7 +21,7 @@ The Boombeastic is made of 8 wooden frames: back, front, and 6 in between. The i
 
 The assembly order will be the following (presuming you're stacking the plates onto a surface): 1) Backplate, with large rectangular gap at the bottom, and the 3 close holes in the top right corner. 2) Layers 1-6, so that the number faces up, on the top left 3) Frontplate, with print towards you, and large rectangular gap at bottom.
 
-[<img src="https://www.dropbox.com/s/exb6hni7sow8lvw/boombeastic%20layers.png?raw=1" align="middle" height=500/> ](https://www.dropbox.com/s/exb6hni7sow8lvw/boombeastic%20layers.png?raw=1)
+[<img src="https://www.dropbox.com/s/exb6hni7sow8lvw/boombeastic%20layers.png?raw=1" align="middle" height=500 target="_blank" /> ](https://www.dropbox.com/s/exb6hni7sow8lvw/boombeastic%20layers.png?raw=1)
 
 ### Step 1. Solder everything
 
@@ -52,7 +51,7 @@ Get your soldering iron ready, as we're about to solder our parts.
 
 #### 1.c Solder the speaker
 
-[<img style="margin-bottom:1em;" align="right" src="https://www.dropbox.com/s/ev70ie34pwpgtyz/Boombeastic%20speaker%20soldering.jpg?raw=1" height=300/> ](https://www.dropbox.com/s/ev70ie34pwpgtyz/Boombeastic%20speaker%20soldering.jpg?raw=1)
+[<img style="margin-bottom:1em;" align="right" src="https://www.dropbox.com/s/ev70ie34pwpgtyz/Boombeastic%20speaker%20soldering.jpg?raw=1" height=300 target="_blank"/> ](https://www.dropbox.com/s/ev70ie34pwpgtyz/Boombeastic%20speaker%20soldering.jpg?raw=1)
 
 - Grab your bi-polar electric wires, and cut to roughly 15 cm in length (this leaves some margin for error, in case you need to redo any soldering later on)
 
@@ -73,7 +72,7 @@ If not, do this now: [Provision Pi](https://github.com/resin-io-projects/boombea
 - Grab the backplate. Fit 6 of the small screws to the frame, so that the screw heads are on the outer side of the backplate, and so that the only holes that won’t have screws are the four most outer corners. 
 Put backplate back down, with screws facing towards you.
 
-[<img style="margin-bottom:1em;" src="https://www.dropbox.com/s/bid63setx2xjgu2/boombeastic%20back%20with%20screws.png?raw=1" height=300 />](https://www.dropbox.com/s/j5aq9a6mfm85a7r/Boombeastic%20step%201%20backplate.jpg?raw=1) 
+[<img style="margin-bottom:1em;" src="https://www.dropbox.com/s/bid63setx2xjgu2/boombeastic%20back%20with%20screws.png?raw=1" height=300 target="_blank" />](https://www.dropbox.com/s/j5aq9a6mfm85a7r/Boombeastic%20step%201%20backplate.jpg?raw=1) 
 
 - Now, grab your Pi. **Note**: Make sure your SD card is fitted in the Pi.
 
@@ -85,7 +84,7 @@ Put backplate back down, with screws facing towards you.
 
 By now, your backplate should look like this:
 
-[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1"  height=350 />](https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1)
+[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1"  height=350 target="_blank" />](https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1)
 
 #### 2.c Fit the LED matrix
 
@@ -93,7 +92,7 @@ By now, your backplate should look like this:
 
 **NB** This is a very tight fit. You might find that you'll have to chip away at the edges of the hole using some sharp blade (eg scissor/cutter)
 
-[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/gp36bs3l6x5a2lv/Boombeastic%20leds.jpg?raw=1" height=350 />](https://www.dropbox.com/s/gp36bs3l6x5a2lv/Boombeastic%20leds.jpg?raw=1)
+[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/gp36bs3l6x5a2lv/Boombeastic%20leds.jpg?raw=1" height=350 target="_blank" />](https://www.dropbox.com/s/gp36bs3l6x5a2lv/Boombeastic%20leds.jpg?raw=1)
 
 #### 2.d Attach the speaker
 
@@ -112,7 +111,7 @@ For this, place and stack the frames in the following manner:
 - While making sure the screws don't fall out, place the backplate down next to the frontplate, to the right, and so that the amp breakout is on the top right corner.
 - On top of the back frame, and threading through the screws, stack layers 1-4 (so that the number is on the top left)
 
-[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/uckw6bykif7yjj2/Boombeastics%20stacking.jpg?raw=1" />](https://www.dropbox.com/s/uckw6bykif7yjj2/Boombeastics%20stacking.jpg?raw=1)
+[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/uckw6bykif7yjj2/Boombeastics%20stacking.jpg?raw=1" target="_blank" />](https://www.dropbox.com/s/uckw6bykif7yjj2/Boombeastics%20stacking.jpg?raw=1)
 
 ### Step 4. Wiring
 
@@ -173,7 +172,7 @@ _(i2c is the protocol through which the Pi talks to the LED matrix. It allows up
 
 Example of a result indicating a correctly wired LED backpack:
 
-[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/y2vh99l9bz4egr3/Terminal%20led%20output.jpg?raw=1" />](https://www.dropbox.com/s/y2vh99l9bz4egr3/Terminal%20led%20output.jpg?raw=1)
+[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/y2vh99l9bz4egr3/Terminal%20led%20output.jpg?raw=1" target="_blank" />](https://www.dropbox.com/s/y2vh99l9bz4egr3/Terminal%20led%20output.jpg?raw=1)
 
 - **Lights form a Wifi-like pattern**. This means your device isn't connecting to the Wifi network.
 
@@ -188,7 +187,7 @@ This should play a handsome voice repeating "Left, right, left, right" -- if not
 (To stop the command, type _Ctrl C_ )
 
 ### Step 6: Close it up
-[<img style="margin: 1em auto;" align="right" src="https://www.dropbox.com/s/2ylbh6vaq65zpac/Boombeastic.jpg?raw=1" />](https://www.dropbox.com/s/2ylbh6vaq65zpac/Boombeastic.jpg?raw=1)
+[<img style="margin: 1em auto;" align="right" src="https://www.dropbox.com/s/2ylbh6vaq65zpac/Boombeastic.jpg?raw=1" target="_blank" />](https://www.dropbox.com/s/2ylbh6vaq65zpac/Boombeastic.jpg?raw=1)
 All set? Time to close up your Boombeastic. To do this, take your front layers, and place them onto layers 0-4, threading the four screws through the corner holes.
 
 This may take some work to move the wires so the case can close. 
