@@ -88,7 +88,7 @@ By now, your backplate should look like this:
 
 #### 2.c Fit the LED matrix
 
-- Take the front plate of Boombeastic and fit the LED matrix and backpack in the rectangular slot intended for the LEDs. You'll want the pins to be on the inside, i.e. on the opposite side of the logo, and so that the row of 4 pins is closer to the bottom of the frame. It doesn't really matter if those pins end up on the upper edge, but if they do, you'll just need to be mindful of it when wiring (Step 4).
+- Take the front plate of Boombeastic and fit the LED matrix and backpack in the rectangular slot intended for the LEDs. You'll want the pins to be on the inside, i.e. on the opposite side of the logo, and so that the row of 4 pins is closer to the top of the frame.
 
 **NB** This is a very tight fit. You might find that you'll have to chip away at the edges of the hole using some sharp blade (eg scissor/cutter)
 
@@ -127,7 +127,7 @@ For this, place and stack the frames in the following manner:
 
 - From the jumper jerky peel four wires. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/wiki/Wiring) to wire the matrix, or the table below.
 
-**Important** If you use the diagram above as a guide, and placed your LED pins on the upper edge of the frame, note that you should be placing your wires on the LED matrix in the inverted order than the one shown on the diagram (i.e. your purple wire should be on the left, followed by orange, black and then red). If your pins are at the bottom of the matrix, ignore this.
+**Important** If you use the diagram above as a guide, note that you should be placing your wires on the LED matrix in the inverted order than the one shown on the diagram (i.e. your purple wire should be on the left, followed by orange, black and then red), because the diagram looks at the LED backpack from the front.
 
 | Wiring diagram color | LED Matrix pin | Raspberry Pi pin |
 |----------------------|----------------|------------------|
