@@ -89,6 +89,8 @@ From the jumper jerky peel four wires. You can use the [wiring diagram](https://
 
 *Note: the GAIN and SD pins on the amp are not connected.*
 
-### Step 14. Now’s a good time to test the wiring, before closing it all up. Boot it up! Do you see a smiley face on the LED matrix? Does it connect to the network? Does it play music without ? If not, now’s a good time to find a wiring issue and fix it.
+### Step 14. 
+
+Now’s a good time to test the wiring, before closing it all up. Boot it up! Do you see a smiley face on the LED matrix? Does it connect to the network? Does it play music without ? If not, now’s a good time to find a wiring issue and fix it.
 
 Step 15. Bolt the layers of wood together. This may take some work to move the wires so the case can close. You can bend the pins (eg. to move the amp jumpers out of the way of the speaker).
