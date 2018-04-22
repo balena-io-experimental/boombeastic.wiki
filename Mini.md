@@ -20,21 +20,21 @@ When stacking them, first place the backplate down, so that the large rectangula
 
 ### Step 1. Fit the Raspberri Pi
 
-- This step assumes you have already provisioned your Pi. If not, [do this now](https://github.com/resin-io-projects/boombeastic/wiki/Provisioning)
+**Note**: This step assumes you have already provisioned your Pi. If not, [do this now](https://github.com/resin-io-projects/boombeastic/wiki/Provisioning)
 
-- ***Note: if for whatever reason you took the SD card out of the Pi, now’s a good time to put it in, before you screw all the tiny nylon bolts on.**
-
-- Grab the backplate. Fit 6 of the small screws to the frame, so that the screw heads are on the outer side of the backplate, and so that the only holes that won’t have screws are the four most outer corners. Illustration:
+i. Grab the backplate. Fit 6 of the small screws to the frame, so that the screw heads are on the outer side of the backplate, and so that the only holes that won’t have screws are the four most outer corners. Illustration:
 
 <img src="https://www.dropbox.com/s/j5aq9a6mfm85a7r/Boombeastic%20step%201%20backplate.jpg?raw=1" href="https://www.dropbox.com/s/j5aq9a6mfm85a7r/Boombeastic%20step%201%20backplate.jpg?raw=1" height=300/> 
 
-- Next, place the Pi onto the backplate, over the four screws near the cutout. Screw on four spacers or nuts to hold it in place. Illustration (ignore the amp on the image):
+ii. Now, grab your Pi. ***Note: if for whatever reason you took the SD card out of the Pi, now’s a good time to put it in, before you screw all the tiny nylon bolts on.**
+
+iii. Place the Pi onto the backplate, over the four screws near the cutout. Screw on four spacers or nuts to hold it in place. Illustration (ignore the amp on the image):
 
 <img src="https://www.dropbox.com/s/0qhc1biovuoigpi/boombeastic%20back%20with%20pi.png?raw=1" href="https://www.dropbox.com/s/cdxahl7sa77ip9d/Boombeastic%20step%201%20Pi.jpg?raw=1" height=350 />
 
-### Step 3. Solder ALL THE THINGS
+### Step 2. Solder ALL THE THINGS
 
-3a. Solder the screw terminal block and pins to 12S amp breakout. The screw terminal block and pins come with the amp breakout.
+i. Solder the screw terminal block and pins to 12S amp breakout. The screw terminal block and pins come with the amp breakout.
 
 Start with the screw terminal block -- they look like a tiny box with two pins. Orient the terminals so they are on the same side of the wood layer as the other components, at the edge of the wood layer (so you can access them later). Solder the pins.
 
@@ -46,28 +46,28 @@ Next add the set of pins. The Adafruit set of pins we received came with an extr
 
 3d. Solder the speaker wires to the speaker.
 
-### Step 4. Sit the 12S amp breakout over the two nylon hex nuts in the upper right corner of wood layer 0. Screw on two 10mm spacers to hold the amp breakout in place.
+### Step 3. Sit the 12S amp breakout over the two nylon hex nuts in the upper right corner of wood layer 0. Screw on two 10mm spacers to hold the amp breakout in place.
 
-### Step 5. Stack wooden layers 1-5.
+### Step 4. Stack wooden layers 1-5.
 
-### Step 6. To the faceplate (with the resin logo) install four white nylon screws. Screw heads should be on the side with the printing. Screw down a nut for every screw.
+### Step 5. To the faceplate (with the resin logo) install four white nylon screws. Screw heads should be on the side with the printing. Screw down a nut for every screw.
 
 *Note: if the screw heads or nuts block being able to install the LED matrix, take the time to turn the nuts so they’re flush with the cutout, which should allow the LED matrix space.*
 
-### Step 7. Press-fit the LED Backpack in its housing (this is a tight fit by design), with the pins you soldered on the top (relative to the faceplate).
+### Step 6. Press-fit the LED Backpack in its housing (this is a tight fit by design), with the pins you soldered on the top (relative to the faceplate).
 
-### Step 8. Align the speaker over the circular cutout in the faceplate, with the leads facing the closer edge of the back of the faceplate. Insert four nylon screws through the front of the faceplate and speaker frame. Use four black nylon nuts to tighten down.
+### Step 7. Align the speaker over the circular cutout in the faceplate, with the leads facing the closer edge of the back of the faceplate. Insert four nylon screws through the front of the faceplate and speaker frame. Use four black nylon nuts to tighten down.
 
-### Step 9. Wire the speaker.
+### Step 8. Wire the speaker.
 Remove the red and brown wires from the jumper jerky to use as speaker wire. You’ll need to remove the jumpers from each end and strip the wires. If you have speaker wire, you can use that instead.
 Solder dark wire to the – thingie on the speaker
 Solder red wire to the + thingie on the speaker
 
-### Step 10. Thread the speaker wires through wooden layers 1-5.
+### Step 9. Thread the speaker wires through wooden layers 1-5.
 
-### Step 11. Wire speaker to the 12S amp breakout on the backplate. Insert the dark wire into the – thingie on the terminal block, tighten the screw. Insert the red wire into the + thingie on the terminal block, tighten the screw.
+### Step 10. Wire speaker to the 12S amp breakout on the backplate. Insert the dark wire into the – thingie on the terminal block, tighten the screw. Insert the red wire into the + thingie on the terminal block, tighten the screw.
 
-### Step 12. Wire the LED matrix to the Pi
+### Step 11. Wire the LED matrix to the Pi
 From the jumper jerky peel four wires. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/wiki/Wiring) to wire the matrix, or this table:
 
 | Wiring diagram color | LED Matrix pin | Raspberry Pi pin |
@@ -77,7 +77,7 @@ From the jumper jerky peel four wires. You can use the [wiring diagram](https://
 | orange               | SDA            | 3                |
 | violet               | SCL            | 5                |
 
-### Step 13. Wire the amplifier to the Pi. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/wiki/Wiring) to wire the amplifier, or this table:
+### Step 12. Wire the amplifier to the Pi. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/wiki/Wiring) to wire the amplifier, or this table:
 
 | Wiring diagram color | Amp pin | Raspberry Pi pin |
 |----------------------|---------|------------------|
