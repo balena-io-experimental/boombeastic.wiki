@@ -84,13 +84,13 @@ Put backplate back down, with screws facing towards you.
 
 By now, your backplate should look like this:
 
-[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1"  height=350 />](https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1)
+[<img style="margin: 1em auto;" src="https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1"  height=430 />](https://www.dropbox.com/s/h502smxztp7cp9y/boombeastic%20back%20with%20pi%20and%20amp.png?raw=1)
 
 #### 2.c Fit the LED matrix
 
 - Take the front plate of Boombeastic and fit the LED matrix and backpack in the rectangular slot intended for the LEDs. You'll want the pins to be on the inside, i.e. on the opposite side of the logo, and so that the row of 4 pins is closer to the top of the frame.
 
-**NB** This is a very tight fit. You might find that you'll have to chip away at the edges of the hole using some sharp blade (eg scissor/cutter)
+**NB** This is a very tight fit. You might find that you'll have to scrape away at the edges of the hole using some sharp blade (eg scissor/cutter)
 
 [<img style="margin: 1em auto;" src="https://www.dropbox.com/s/gp36bs3l6x5a2lv/Boombeastic%20leds.jpg?raw=1" height=350 />](https://www.dropbox.com/s/gp36bs3l6x5a2lv/Boombeastic%20leds.jpg?raw=1)
 
