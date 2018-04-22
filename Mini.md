@@ -40,32 +40,39 @@ Start with the screw terminal block -- they look like a tiny box with two pins. 
 
 Next add the set of pins. The Adafruit set of pins we received came with an extra pin, we snapped one off the end before soldering. Check the orientation of the pins before soldering - pins should be sticking up on the same side as the the screw terminals, with the short side of the pins down into the connectors.
 
-3b. Solder the pins on the LED Backpack.  The pins should be oriented so that they are sticking up toward you when you are looking at the chip on the LED Backpack.  (You might also have to snap off extra pins here.)
+ii. Solder the pins on the LED Backpack.  The pins should be oriented so that they are sticking up toward you when you are looking at the chip on the LED Backpack.  (You might also have to snap off extra pins here.)
 
-3c. Connect the LED matrix to the LED Backpack.  BE SURE TO DO THIS THE CORRECT WAY: https://learn.adafruit.com/adafruit-led-backpack/1-2-8x8-matrix
+iii. Connect the LED matrix to the LED Backpack.  BE SURE TO DO THIS THE CORRECT WAY: https://learn.adafruit.com/adafruit-led-backpack/1-2-8x8-matrix
 
-3d. Solder the speaker wires to the speaker.
+iv. Solder the speaker wires to the speaker.
 
-### Step 3. Sit the 12S amp breakout over the two nylon hex nuts in the upper right corner of wood layer 0. Screw on two 10mm spacers to hold the amp breakout in place.
+### Step 3. 
+Sit the 12S amp breakout over the two nylon hex nuts in the upper right corner of wood layer 0. Screw on two 10mm spacers to hold the amp breakout in place.
 
-### Step 4. Stack wooden layers 1-5.
+### Step 4. 
+Stack wooden layers 1-5.
 
-### Step 5. To the faceplate (with the resin logo) install four white nylon screws. Screw heads should be on the side with the printing. Screw down a nut for every screw.
+### Step 5.
+To the faceplate (with the resin logo) install four white nylon screws. Screw heads should be on the side with the printing. Screw down a nut for every screw.
 
 *Note: if the screw heads or nuts block being able to install the LED matrix, take the time to turn the nuts so they’re flush with the cutout, which should allow the LED matrix space.*
 
-### Step 6. Press-fit the LED Backpack in its housing (this is a tight fit by design), with the pins you soldered on the top (relative to the faceplate).
+### Step 6. 
+Press-fit the LED Backpack in its housing (this is a tight fit by design), with the pins you soldered on the top (relative to the faceplate).
 
-### Step 7. Align the speaker over the circular cutout in the faceplate, with the leads facing the closer edge of the back of the faceplate. Insert four nylon screws through the front of the faceplate and speaker frame. Use four black nylon nuts to tighten down.
+### Step 7. 
+Align the speaker over the circular cutout in the faceplate, with the leads facing the closer edge of the back of the faceplate. Insert four nylon screws through the front of the faceplate and speaker frame. Use four black nylon nuts to tighten down.
 
 ### Step 8. Wire the speaker.
 Remove the red and brown wires from the jumper jerky to use as speaker wire. You’ll need to remove the jumpers from each end and strip the wires. If you have speaker wire, you can use that instead.
 Solder dark wire to the – thingie on the speaker
 Solder red wire to the + thingie on the speaker
 
-### Step 9. Thread the speaker wires through wooden layers 1-5.
+### Step 9.
+Thread the speaker wires through wooden layers 1-5.
 
-### Step 10. Wire speaker to the 12S amp breakout on the backplate. Insert the dark wire into the – thingie on the terminal block, tighten the screw. Insert the red wire into the + thingie on the terminal block, tighten the screw.
+### Step 10. 
+Wire speaker to the 12S amp breakout on the backplate. Insert the dark wire into the – thingie on the terminal block, tighten the screw. Insert the red wire into the + thingie on the terminal block, tighten the screw.
 
 ### Step 11. Wire the LED matrix to the Pi
 From the jumper jerky peel four wires. You can use the [wiring diagram](https://github.com/resin-io-projects/boombeastic/wiki/Wiring) to wire the matrix, or this table:
