@@ -1,7 +1,7 @@
 # Provisioning your Raspberry Pi on resin.io
 
 - Sign up for a [resin.io](https://dashboard.resin.io/signup) account
-- Create a new resin.io application to manage your Boombeastic
+- Create a new resin.io application to manage your Boombeastic. It can be a **starter** or **microservices** type
 - Add SSH key
   - More detailed information about the application creation process (including adding a SSH key) is available in the [resin.io getting started guide](http://docs.resin.io/raspberrypi3/nodejs/getting-started/) and create a new Raspberry Pi zero or Raspberry Pi 2/2+/3 application (depending on what Raspberry Pi you have). Name this application whatever you want, e.g. `BoombeasticMini`.
 - clone this repository to your local system and open up the Boombeastic project by pasting the following into a terminal<sup>1</sup>:
