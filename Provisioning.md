@@ -8,8 +8,7 @@
 `git clone https://github.com/resin-io-projects/boombeastic`
 `cd boombeastic`
 - set these variables in the `Fleet Configuration` application side tab
-  - `RESIN_HOST_CONFIG_dtoverlay` = `hifiberry-dac`
-  - `RESIN_HOST_CONFIG_device_tree_overlay` = `i2s-mmap`
+  - `RESIN_HOST_CONFIG_dtoverlay` = `"hifiberry-dac","i2s-mmap"`
   - `RESIN_HOST_CONFIG_dtparam` = `audio=off,i2c_arm=on,spi=on`
 
 - add the _resin remote_ to your local workspace using the useful shortcut in the dashboard UI.  Copy and paste the line from the top of your application page into a terminal and run it.
