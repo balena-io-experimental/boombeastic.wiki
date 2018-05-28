@@ -17,9 +17,9 @@ The only tools you'll need are i) a soldering iron; ii) a screwdriver and *optio
 
 ### Before you start
 
-The Boombeastic is made of 8 wooden frames: back, front, and 6 in between. The inside frames have numbers in the top left corner going from 1 to 5, the one without a number should be number 6.
+The Boombeastic is made of 9 wooden frames: back, front, and 7 in between. The inside frames have numbers in the top left corner going from 1 to 7.
 
-The assembly order will be the following (presuming you're stacking the plates onto a surface): 1) Backplate, with large rectangular gap at the bottom, and the 3 close holes in the top right corner. 2) Layers 1-6, so that the number faces up, on the top left 3) Frontplate, with print towards you, and large rectangular gap at bottom.
+The assembly order will be the following (presuming you're stacking the plates onto a surface): 1) Backplate, with large rectangular gap at the bottom, and the 3 close holes in the top right corner. 2) Layers 1-7, so that the number faces up, on the top left 3) Frontplate, with print towards you, and large rectangular gap at bottom.
 
 [<img src="https://www.dropbox.com/s/exb6hni7sow8lvw/boombeastic%20layers.png?raw=1" align="middle" height=500 /> ](https://www.dropbox.com/s/exb6hni7sow8lvw/boombeastic%20layers.png?raw=1)
 
