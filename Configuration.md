@@ -37,7 +37,7 @@ mopidy | MOPIDY_SPOTIFY_ENABLED | `0` | if set `1` loads the [Spotify extension]
 mopidy | MOPIDY_SPOTIFY_USERNAME | `none` | your Spotify username
 mopidy | MOPIDY_SPOTIFY_PASSWORD | `none` | your Spotify password
 
-#### Spotify (via Spotify Connect)
+#### Spotify (via Spotify Connect, from your Spotify official app)
 Service | Variable | Default | Description
 ------------ | ------------ | ------------- | -------------
 spotify | SPOTIFY_USERNAME | `none` | your Spotify username. If set, will allow you to stream to the boombeastic remotely (from different networks, across the Internet)
