@@ -30,12 +30,18 @@ mopidy | MOPIDY_GMUSIC_USERNAME | `none` | your Google username
 mopidy | MOPIDY_GMUSIC_PASSWORD | `none` | your Google Play Music password (an [app password](https://support.google.com/accounts/answer/185833) is suggested as a best practice)
 mopidy | MOPIDY_GMUSIC_ALL_ACCESS | `0` | if set `1` configures the extension for handling the All Access subscription
 
-#### Spotify
+#### Spotify (via mopidy)
 Service | Variable | Default | Description
 ------------ | ------------ | ------------- | -------------
 mopidy | MOPIDY_SPOTIFY_ENABLED | `0` | if set `1` loads the [Spotify extension](https://github.com/mopidy/mopidy-spotify#mopidy-spotify)
 mopidy | MOPIDY_SPOTIFY_USERNAME | `none` | your Spotify username
 mopidy | MOPIDY_SPOTIFY_PASSWORD | `none` | your Spotify password
+
+#### Spotify (via Spotify Connect)
+Service | Variable | Default | Description
+------------ | ------------ | ------------- | -------------
+spotify | SPOTIFY_USERNAME | `none` | your Spotify username. If set, will allow you to stream to the boombeastic remotely (from different networks, across the Internet)
+spotify | SPOTIFY_PASSWORD | `none` | your Spotify password. If set, will allow you to stream to the boombeastic remotely (from different networks, across the Internet)
 
 #### Soundcloud
 Service | Variable | Default | Description
