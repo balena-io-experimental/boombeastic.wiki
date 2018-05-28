@@ -20,6 +20,8 @@ Welcome to the BoomBeastic wiki!
 
 * [AirPlay&reg; streaming](https://github.com/resin-io-projects/boombeastic/wiki/Streaming-music-to-BoomBeastic-via-AirPlay) <sup>3</sup> 
 
+* [Spotify Connect&reg; streaming](https://github.com/resin-io-projects/boombeastic/wiki/Streaming-music-to-BoomBeastic-via-Spotify-Connect) <sup>4</sup> 
+
 * [Emoji drawing](https://github.com/resin-io-projects/boombeastic/wiki/Using-BoomBeastic-Emoji-drawing)
 
 * [Setting up WiFi credentials](https://github.com/resin-io-projects/boombeastic/wiki/Setting-up-WiFi-credentials)
@@ -31,3 +33,5 @@ Welcome to the BoomBeastic wiki!
 <sup>2</sup> *This documentation is assuming some basic soldering skills*
 
 <sup>3</sup> *AirPlay is a registered trademark of Apple inc.*
+
+<sup>4</sup> *Spotify is a registered trademark of Spotify AB.*
